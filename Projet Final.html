@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Le restaurant: La Gourmandiz</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f5ef;
+            color: #333;
+        }
+        header {
+            background-color: #263d2b;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 20px;
+        }
+        nav {
+            background-color: #d45252;
+            text-align: center;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        a:link {
+            color: white;
+        }
+
+        a:hover {
+            color: #263d2b;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: #ffffff;
+        }
+        .section {
+            padding: 30px;
+            margin: 20px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        .section h2 {
+            color: #263d2b;
+            text-align: center;
+        }
+        .nourriture-image {
+            width: 350px;
+            max-width: 100%;
+            height: 230px;
+            object-fit: cover;
+            float: right;
+            margin: 10px 20px;
+            border-radius: 10px;
+        }
+        .clear {
+            clear: both;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th {
+            background-color: #263d2b;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            padding: 15px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+        
+        .highlight {
+            color: #b43232;
+            font-weight: bold;
+        }
+
+        .hours {
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .contact {
+            text-align: center;
+            line-height: 1.8;
+        }
+        .reservation {
+            display: inline-block;
+            background-color: #263d2b;
+            color: white;
+            padding: 15px 25px;
+            margin: 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .reservation:hover {
+            background-color: #d45252;
+            color: white;
+        }
+
+        footer {
+            background-color: #263d2b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        #special {
+            color: #b43232;
+            font-size: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>La Gourmandiz</h1>
+        <p>Une expérience culinaire qui éveille vos sens !</p>
+    </header>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#menu">Menu</a>
+        <a href="#horaires">Horaires</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="section" id="accueil">
+        <h2>Bienvenue à Gourmandiz</h2>
+
+        <img
+            class="nourriture-image"
+            src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
+            alt="Délicieux plat gastronomique avec des légumes frais"
+            width="350"
+            height="230"
+        >
+
+        <p>
+            Bienvenue au <span class="highlight">Gourmandiz</span>,
+            un restaurant chaleureux où la passion de la cuisine
+            rencontre la fraîcheur des ingrédients.
+        </p>
+
+        <p>
+            Nous proposons des plats délicieux préparés avec
+            des produits frais et locaux. Notre objectif est de
+            vous offrir un moment agréable dans une ambiance
+            conviviale et familiale.
+        </p>
+
+        <p id="special">
+            La qualité et le goût dans chaque assiette !
+        </p>
+        
+        <div class="clear"></div>
+
+        
+    </div>
+
+    <div class="section" id="apropos">
+        <h2>À propos de nous</h2>
+
+        <p>
+            La Gourmandiz est un restaurant qui célèbre
+            la cuisine traditionnelle et moderne.
+            Notre équipe prépare chaque repas avec amour,
+            créativité et attention aux détails.
+        </p>
+
+        <p>
+            Que ce soit pour un dîner romantique, un repas
+            en famille ou une sortie entre amis, nous sommes
+            heureux de vous accueillir !
+        </p>
+    </div>
+
+    <div class="section" id="menu">
+        <h2>Notre Menu</h2>
+
+        <p>Découvrez quelques-unes de nos spécialités :</p>
+
+        <table>
+            <tr>
+                <th>Plat</th>
+                <th>Description</th>
+                <th>Prix</th>
+            </tr>
+
+            <tr>
+                <td>Pizza Margherita</td>
+                <td>Tomates fraîches, mozzarella et basilic</td>
+                <td>16 &dollar;</td>
+            </tr>
+
+            <tr>
+                <td>Pâtes Carbonara</td>
+                <td>Pâtes crémeuses avec parmesan et bacon</td>
+                <td>18 &dollar;</td>
+            </tr>
+
+            <tr>
+                <td>Saumon grillé</td>
+                <td>Saumon frais accompagné de légumes</td>
+                <td>22 &dollar;</td>
+            </tr>
+
+            <tr>
+                <td>Salade César</td>
+                <td>Poulet grillé, salade, parmesan et sauce César</td>
+                <td>14 &dollar;</td>
+            </tr>
+
+            <tr>
+                <td>Fondant au chocolat</td>
+                <td>Gâteau au chocolat avec cœur fondant</td>
+                <td>9 &dollar;</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section" id="horaires">
+        <h2>Nos heures d'ouverture</h2>
+
+        <div class="hours">
+            <p>Lundi : Fermé</p>
+            <p>Mardi au Vendredi : 10h00 - 22h00</p>
+            <p>Samedi : 12h00 - 23h30</p>
+            <p>Dimanche : 12h00 - 21h30</p>
+        </div>
+    </div>
+    <div class="section" id="contact">
+        <h2>Contactez-nous</h2>
+
+        <div class="contact">
+            <p><strong>Adresse :</strong> 123 Rue Principale, Montréal, QC</p>
+
+            <p><strong>Téléphone :</strong> (514) 123-4567</p>
+
+            <p><strong>Email :</strong> contact@gourmandiz.ca</p>
+
+            <a class="reservation"
+               href="mailto:contact@gourmandiz.ca?subject=Reservation%20de%20table">
+                Réserver une table
+            </a>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 La Gourmandiz. Tous droits réservés.</p>
+        <p>Créé par Yasser Wahbi</p>
+    </footer>
+
+</body>
+</html>
